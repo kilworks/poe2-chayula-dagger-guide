@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PoE 2 1.0 · Acolyte of Chayula dual daggers</title>
+<!--
+  Guide as much as dashboard: steps keep short lists.
+  Stages follow acts because the source guides give no level ranges. Dark only by design.
+  Every number is copied from the sources in the footer, with its date. No live fetch.
+-->
+<style>
+:root{color-scheme:dark;--bg:#0e0d0c;--card:#171513;--line:#2a2622;--txt:#e9e4dc;--mute:#9a9187;--accent:#a67cf0;--accent-soft:#221a33;--warn:#f08a4b;--warn-soft:#2b1a10}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+.wrap{max-width:1400px;margin:0 auto;padding:24px}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:20px}
+h1{font-size:20px;font-weight:600;margin:0 auto 0 0}
+h2{font-size:15px;font-weight:600;margin:0 0 12px}
+.pill{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 12px;font-size:12px;color:var(--mute)}
+.pill .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#16a34a;margin-right:6px}
+.grid{display:grid;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.label{font-size:12px;color:var(--mute);font-weight:500}
+.sub{font-size:12px;color:var(--mute)}
+.stats{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 32px;padding:4px 0 18px;border-bottom:1px solid var(--line)}
+.stats .hero{font-size:44px;font-weight:600;color:var(--accent);line-height:1}
+.stats .hero small{font-size:14px;font-weight:500;color:var(--mute);margin-left:8px}
+.stats .s{color:var(--mute)}
+.stats .s b{color:var(--txt);font-weight:600;margin-right:4px}
+.seg{display:flex;gap:4px;margin:16px 0 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:4px;width:max-content;max-width:100%;flex-wrap:wrap}
+.seg button{background:none;border:0;color:var(--mute);font:500 13px system-ui;padding:7px 14px;border-radius:7px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--accent-soft);color:var(--txt);box-shadow:inset 0 0 0 1px var(--accent)}
+.now{margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:700px){.now{grid-template-columns:1fr}}
+.now .t{font-size:16px;font-weight:600;margin:2px 0 6px}
+.now ul,.step ul{margin:0;padding-left:18px}
+.now li,.step li{margin:3px 0}
+.main{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);margin-top:16px}
+@media (max-width:900px){.main{grid-template-columns:1fr}}
+.heat{width:100%;border-collapse:separate;border-spacing:3px}
+.heat td,.heat th{padding:6px 8px;text-align:right;border:0}
+.heat td:first-child,.heat th:first-child{text-align:left;padding-left:0}
+.heat th{font-size:12px;color:var(--mute);font-weight:500}
+.heat td.c{border-radius:5px;font-weight:500;white-space:nowrap}
+.heat tr.me td:first-child{color:var(--accent);font-weight:600}
+table.t{width:100%;border-collapse:collapse}
+table.t td,table.t th{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+table.t th{font-size:12px;color:var(--mute);font-weight:500}
+.steps{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.step{transition:opacity .2s}
+.step.off{opacity:.38}
+.step.on{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.step .lvl{font-size:12px;color:var(--accent);font-weight:600}
+.step h3{font-size:15px;margin:2px 0 10px}
+.k{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);margin:10px 0 4px}
+.combo{background:var(--accent-soft);border-radius:8px;padding:6px 10px;font-weight:500}
+.gate{background:var(--warn-soft);border:1px solid var(--warn);border-radius:6px;padding:8px 10px;margin:8px 0}
+.two{grid-template-columns:1fr 1fr;margin-top:16px}
+@media (max-width:900px){.two{grid-template-columns:1fr}}
+footer{margin-top:20px;font-size:12px;color:var(--mute)}
+a{color:var(--accent)}
+kbd{display:inline-block;min-width:22px;text-align:center;font:600 12px system-ui;background:var(--accent-soft);border:1px solid var(--accent);border-radius:5px;padding:1px 6px;margin:0 2px;color:var(--txt)}
+.tip{border-bottom:1px dotted var(--mute);cursor:help}
+@media (prefers-reduced-motion:reduce){.step{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>PoE 2 1.0 · Monk Acolyte of Chayula · dual daggers</h1>
+  <span class="pill">Softcore Trade · fresh start</span>
+  <span class="pill"><span class="dot"></span>Data from 2026-12-16</span>
+  <span class="pill">Patch 1.0.0b Hotfix 3</span>
+</header>
+
+<section class="stats">
+  <span class="hero">S<small>on all 5 compared tier lists</small></span>
+  <span class="s"><b>11.27%</b>Trade ladder · #3, rising</span>
+  <span class="s"><b>43%</b>of Chayula use dual daggers</span>
+  <span class="s"><b>Str 25 · Dex 40 · Int 20</b></span>
+</section>
+
+<div class="seg" role="group" aria-label="Where I am" id="seg"></div>
+<section class="now">
+  <div class="card"><div class="label">Now</div><div class="t" id="nowT"></div><div id="nowB"></div></div>
+  <div class="card"><div class="label" id="nextL"></div><div class="t" id="nextT"></div><div id="nextB"></div></div>
+</section>
+
+<h2 style="margin:24px 0 12px">Progression</h2>
+<section class="grid steps">
+  <div class="card step">
+    <div class="lvl">Step 0 · before the Monk</div>
+    <h3>Shadow mule</h3>
+    <ul>
+      <li>Make a Shadow, pick up the first-zone dagger without equipping it</li>
+      <li>Respawn at the checkpoint: second dagger</li>
+      <li>Grab Shroud, cut Viper Strike</li>
+      <li>Stash everything, then make the Monk</li>
+    </ul>
+  </div>
+  <div class="card step">
+    <div class="lvl">Step 1 · Act 1</div>
+    <h3>Shroud, Viper Strike, Blade of Night</h3>
+    <div class="combo">Blade of Night → Shroud → Ethereal Knives ×1-2 → Viper Strike</div>
+    <div class="k">Supports found on the way</div>
+    <ul>
+      <li>Viper Strike + Lightning Attunement</li>
+      <li>Shroud + Conceal</li>
+      <li>Blade of Night + Magnified Area I, Lightning Attunement</li>
+      <li>Ethereal Knives + Retreat I, Rapid Attacks I</li>
+      <li>War Banner + Prolonged Duration I</li>
+    </ul>
+    <div class="k">Level 5 gem</div>
+    <div class="sub">Shadow Assault replaces Viper Strike on bosses</div>
+  </div>
+  <div class="card step">
+    <div class="lvl">Step 2 · rest of the campaign</div>
+    <h3>Shadow Assault and Shades</h3>
+    <div class="combo">Blade of Night → Shroud → Ethereal Knives → Shadow Assault + War Banner</div>
+    <ul>
+      <li>Untargetable boss: Nightmare, then Shadow Assault for max Shades</li>
+      <li>Defense: life + Evasion/Energy Shield</li>
+    </ul>
+    <div class="k">Ascendancy</div>
+    <ul>
+      <li>1 · Waking Dream</li>
+      <li>2 · Lucid Dreaming, "Choice of Power"</li>
+      <li>3 · Herald of Chayula (until then: cold Unravelling)</li>
+      <li>4 · Archon of Chayula, after the Breach quest</li>
+    </ul>
+    <div class="gate">The guide author reports the Breach quest may be bugged: the 4th point can wait for a fix.</div>
+  </div>
+  <div class="card step">
+    <div class="lvl">Step 3 · maps</div>
+    <h3>Eclipse and Into the Breach</h3>
+    <div class="combo">Eclipse → Shadow Assault → Nightmare → Shadow Assault → Blade of Night</div>
+    <ul>
+      <li>Spirit: Grim Bargain (crits give Darkness for Eclipse)</li>
+      <li>Eclipse + Glorious Carnage, Rapid Casting II</li>
+      <li>Into the Breach + Harmonic Remnants II, Remnant Potency II</li>
+      <li>Chaos Inoculation only once gear allows</li>
+    </ul>
+  </div>
+</section>
+
+<h2 style="margin:24px 0 12px">Combos and keys</h2>
+<section class="grid two" style="margin-top:0">
+  <div class="card">
+    <h2>Combos, easiest to hardest</h2>
+    <table class="t">
+      <tr><th>When</th><th>Sequence</th></tr>
+      <tr><td>Clear a pack</td><td><kbd>W</kbd> Shroud → <kbd>Q</kbd> Blade of Night from stealth</td></tr>
+      <tr><td>Boss · Act 1</td><td><kbd>Q</kbd> Blade of Night → <kbd>W</kbd> Shroud (back off) → <kbd>E</kbd> Ethereal Knives ×1-2 → <kbd>R</kbd> Viper Strike until Shroud is back</td></tr>
+      <tr><td>Boss · campaign</td><td><kbd>Q</kbd> Blade of Night → <kbd>W</kbd> Shroud → <kbd>E</kbd> Ethereal Knives → <kbd>T</kbd> War Banner → <kbd>R</kbd> Shadow Assault on repeat</td></tr>
+      <tr><td>Untargetable boss (phase, spawn)</td><td><kbd>RMB</kbd> Nightmare → <kbd>R</kbd> Shadow Assault to max Shades before it becomes attackable</td></tr>
+      <tr><td>Endgame burst (hardest)</td><td><kbd>MMB</kbd> Eclipse → <kbd>R</kbd> Shadow Assault → <kbd>RMB</kbd> Nightmare → <kbd>R</kbd> Shadow Assault (max Shades) → <kbd>Q</kbd> Blade of Night, all inside Eclipse</td></tr>
+    </table>
+    <div class="sub" style="margin-top:8px">Default skill slots: LMB, MMB, RMB, Q W E R T (Ctrl + Q to T on the second bar). Space = dodge roll, X = weapon swap. Key letters are a suggested layout.</div>
+  </div>
+  <div class="card">
+    <h2>Macros: no</h2>
+    <div class="gate">One key = one action. A key that fires 2 skills, or cycles between them, breaks GGG's rules and risks a ban.</div>
+    <table class="t">
+      <tr><th>Allowed</th><th>Not allowed</th></tr>
+      <tr><td>One key per skill</td><td>One key that fires the whole combo</td></tr>
+      <tr><td>Chat macro (/hideout, "ty")</td><td>A key that cycles skills on each press</td></tr>
+      <tr><td>Any key rebinding</td><td>Timers, automatic triggers</td></tr>
+    </table>
+    <div class="sub" style="margin-top:8px"><a href="https://www.pathofexile.com/forum/view-thread/3389653">Will_GGG</a> · <a href="https://thepoeindex.com/overlays">GGG tool rules</a> (read 2026-11-17)</div>
+  </div>
+</section>
+
+<section class="grid main">
+  <div class="card">
+    <h2>Ladder share by mode · Trade top 10</h2>
+    <table class="heat" id="heat"></table>
+    <div class="sub" style="margin-top:8px"><span class="tip" title="poe.ninja snapshot taken by ARPG Meta on 2026-12-16 03:50 UTC. Characters: Trade 124,171, SSF 6,333, HC 5,324, HC SSF 3,042. n/a = outside that mode's top 10.">poe.ninja, 2026-12-16 03:50 UTC · n/a outside top 10</span></div>
+  </div>
+  <div class="card">
+    <h2>The other S-tier picks</h2>
+    <table class="t">
+      <tr><th>Build</th><th>Worth knowing</th></tr>
+      <tr><td>Trap Infiltrator (Shadow)</td><td>S 5/5 · Dart Trap nerf announced</td></tr>
+      <tr><td>Gemling Legionnaire, Oil Grenade</td><td>S 5/5 · crossbow</td></tr>
+      <tr><td>Tactician (Mercenary)</td><td>S 5/5 · 2% of the ladder</td></tr>
+      <tr><td>Master at Arms (Duelist)</td><td>#1 played, A on the lists · ladder plays Engage + Eviscerate</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="grid two">
+  <div class="card">
+    <h2>Stat priority</h2>
+    <table class="t">
+      <tr><th>Slot</th><th>Order</th></tr>
+      <tr><td>Daggers</td><td>damage › +melee levels › increased crit</td></tr>
+      <tr><td>Helmet, amulet, gloves</td><td>crit chance</td></tr>
+      <tr><td>Amulet</td><td>+ melee skill levels</td></tr>
+      <tr><td>Gloves, rings</td><td>flat physical damage</td></tr>
+      <tr><td>Boots</td><td>movement speed</td></tr>
+      <tr><td>Everywhere</td><td>attack speed · life</td></tr>
+      <tr><td>Before Count Geonor</td><td>cold resistance</td></tr>
+    </table>
+  </div>
+  <div class="card">
+    <h2>Starting checklist</h2>
+    <div id="check"></div>
+  </div>
+</section>
+
+<footer>
+  Sources:
+  <a href="https://mobalytics.gg/poe-2/builds/chaos-dagger-chayula-shade-master">CaptainLance9, Mobalytics, Verified</a> (2026-12-16) ·
+  <a href="https://mobalytics.gg/poe-2/builds/perma-eclipse-shades-acolyte-of-chayula-league-starter">MisoxShiru, Mobalytics</a> (2026-12-15) ·
+  <a href="https://guides.craftman.dev/poe2/1.0/builds/eclipse-dagger-acolyte-of-chayula/">craftman.dev</a> (2026-12-14) ·
+  <a href="https://metaroad.gg/poe2/meta/poe2-1-0-league-starter-tier-list">MetaRoad</a> (2026-12-16) ·
+  <a href="https://arpgmeta.com/poe-2-builds-tier-list/">ARPG Meta, poe.ninja snapshot</a> (2026-12-16) ·
+  <a href="https://poe.ninja/poe2/builds">poe.ninja live</a>.
+  No damage numbers tested: expert ratings cross-checked with the ladder. Fan-made, not affiliated with Grinding Gear Games.
+</footer>
+</div>
+<script>
+// [name, Trade, SSF, HC, HC SSF, isMe] ; null = outside that mode's top 10 (ARPG Meta, poe.ninja 2026-12-16 03:50 UTC)
+const ladder=[["Master at Arms (Duelist)",20.28,19.24,13.28,15.58],["Infiltrator (Shadow)",11.28,10.62,6.77,6.96],["Acolyte of Chayula (Monk)",11.27,7.75,7.33,6.34,1],["Deadeye (Ranger)",7.17,null,null,null],["Infernalist (Witch)",6.80,5.04,8.34,5.89],["Assassin (Shadow)",5.98,7.63,4.42,4.47],["Gemling Legionnaire (Merc.)",4.25,null,null,null],["Titan (Warrior)",3.22,7.50,6.23,8.69],["Knight (Duelist)",3.06,7.07,4.66,6.20],["Lich (Witch)",2.82,2.94,5.14,4.36]];
+const fmt=v=>v==null?'n/a':v.toFixed(2)+'%';
+heat.innerHTML='<tr><th>Ascendancy</th><th>Trade</th><th>SSF</th><th>HC</th><th>HC SSF</th></tr>'+ladder.map(r=>`<tr${r[5]?' class="me"':''}><td>${r[0]}</td>${r.slice(1,5).map(v=>{const a=v==null?0:Math.min(v/20.28,1);return `<td class="c" style="background:rgba(166,124,240,${(0.06+a*0.7).toFixed(2)});color:${a>0.55?'#120d1c':'inherit'}">${fmt(v)}</td>`}).join('')}</tr>`).join('');
+const stages=[
+ {n:"Mule",t:"Shadow mule",b:["2 daggers + Shroud + Viper Strike in the stash","Then make the Monk"]},
+ {n:"Act 1",t:"Shroud, Viper Strike, Blade of Night",b:["Blade of Night → Shroud → Ethereal Knives → Viper Strike","Kill Beira for +10% cold resistance","Shadow Assault once you get the level 5 gem"]},
+ {n:"Campaign",t:"Shadow Assault and Shades",b:["Rotation: Blade of Night, Shroud, Ethereal Knives, Shadow Assault + War Banner","Ascendancy: Waking Dream, Lucid Dreaming, Herald of Chayula","Life + Evasion/Energy Shield"]},
+ {n:"Maps",t:"Eclipse and Into the Breach",b:["Grim Bargain on spirit","Eclipse → Shadow Assault → Nightmare → Shadow Assault","Archon of Chayula after the Breach quest","Chaos Inoculation once gear allows"]}];
+const cards=[...document.querySelectorAll('.step')];
+const ul=a=>'<ul>'+a.map(x=>`<li>${x}</li>`).join('')+'</ul>';
+seg.innerHTML=stages.map((s,i)=>`<button data-i="${i}">${s.n}</button>`).join('');
+function setStage(i){i=+i||0;
+ [...seg.children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+ cards.forEach((c,j)=>{c.classList.toggle('on',j===i);c.classList.toggle('off',j!==i)});
+ nowT.textContent=stages[i].t;nowB.innerHTML=ul(stages[i].b);
+ const n=stages[i+1];if(n){nextL.textContent='Next step · '+n.n;nextT.textContent=n.t;nextB.innerHTML=ul(n.b)}else{nextL.textContent='Next step';nextT.textContent='Endgame: upgrade your gear';nextB.innerHTML=''}
+ try{localStorage.setItem('poe2stage',i)}catch{}}
+seg.addEventListener('click',e=>{if(e.target.dataset.i)setStage(e.target.dataset.i)});
+let s0=0;try{s0=localStorage.getItem('poe2stage')||0}catch{};setStage(s0);
+const items=["2 daggers taken with the Shadow","Shroud taken","Viper Strike cut","Everything stashed","Monk created"];
+let saved=[];try{saved=JSON.parse(localStorage.getItem('poe2check')||'[]')}catch{}
+check.innerHTML=items.map((t,i)=>`<label style="display:flex;gap:8px;padding:3px 0;cursor:pointer"><input type="checkbox" data-i="${i}" ${saved[i]?'checked':''}> ${t}</label>`).join('');
+check.addEventListener('change',e=>{saved[e.target.dataset.i]=e.target.checked;try{localStorage.setItem('poe2check',JSON.stringify(saved))}catch{}});
+</script>
+</body>
+</html>
