@@ -344,7 +344,7 @@ The letters only use the game's default skill slots (LMB, MMB, RMB, Q W E R T, C
 - **Gems**: skills and supports of the stage, with the attribute each support costs, how gems work, and where the Spirit goes.
 - **Gear**: an inventory screen drawn for each stage, with the highest pieces the attributes of the tree allow, then slot by slot, upgrade order, dagger bases, resistances, flasks and charms, crafting, currency, loot filter, trade, endgame prices.
 - **Keys**: one key per skill, and the other keys a beginner needs.
-- **Rush route**, zone by zone for Acts 1 to 6. **Attributes**, the list of permanent campaign rewards, first maps, 39 problems a beginner runs into, each with its fix, and the words of the game explained.
+- **Rush route**, zone by zone for Acts 1 to 6. **Attributes**, the list of permanent campaign rewards, first maps, 40 problems a beginner runs into, each with its fix, and the words of the game explained.
 - **Heatmap**: Trade top 10 ascendancies across the 4 modes, colour by share relative to the leader, Chayula highlighted. "n/a" means outside that mode's top 10.
 - **Checklist** for the mule step, also saved in `localStorage`.
 - Dark only, no external fonts, scripts or images.
