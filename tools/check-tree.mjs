@@ -19,6 +19,21 @@ const cutOff = tree => {
 const size = (tree, kind) => [...tree.values()].filter(k => k === kind).length
 const points = tree => size(tree, 0) + Math.max(size(tree, 1), size(tree, 2))
 
+// Strength, Dexterity, Intelligence on weapon set 1 without gear: Monk base, what nodes give, +5 for each attribute node
+const attributes = (s, tree) => {
+  const sum = [7, 11, 11]
+  for (const [n, kind] of tree) {
+    if (kind === 2) continue
+    if (D.nodes[n][3] === 'Attribute') { sum[s.dex.includes(n) ? 1 : 2] += 5; continue }
+    for (const l of (D.nodes[n][4] ?? '').split('\n')) {
+      const add = +(l.match(/^\+(\d+) to /)?.[1] ?? 0)
+      ;['Strength', 'Dexterity', 'Intelligence'].forEach((a, i) => { if (l.includes('to all Attributes') || l.includes(a)) sum[i] += add })
+    }
+  }
+  return sum
+}
+
+let chosen = new Map()
 const tree = new Map()
 for (const s of D.stages) {
   const kind = n => s.sets[0].includes(n) ? 1 : s.sets[1].includes(n) ? 2 : 0
@@ -36,5 +51,12 @@ for (const s of D.stages) {
   assert.deepEqual([...tree.keys()].sort(), [...s.all].sort(), `${s.n}: the steps do not add up to the stage`)
   assert(Math.max(size(tree, 1), size(tree, 2)) <= s.quest, `${s.n}: more weapon set points than the quests give`)
   assert.equal(points(tree), s.level - 1 + s.quest, `${s.n}: level and points disagree`)
-  console.log(`${s.n}: ${points(tree)} points at level ${s.level}, ${size(tree, 0)} normal, ${size(tree, 1)} on set 1, ${size(tree, 2)} on set 2, ok`)
+  const pick = new Map(s.all.filter(n => D.nodes[n][3] === 'Attribute').map(n => [n, s.dex.includes(n)]))
+  assert(s.dex.every(n => pick.has(n)), `${s.n}: a Dexterity choice sits on a node that is not an attribute node`)
+  for (const [n, dex] of pick) assert(!chosen.has(n) || s.refund.includes(n) || chosen.get(n) === dex, `${s.n}: an attribute node changes without a refund`)
+  chosen = pick
+  assert.deepEqual(attributes(s, tree), s.have, `${s.n}: the attribute totals are wrong`)
+  assert(s.have[1] >= s.need[0] && s.have[2] >= s.need[2], `${s.n}: the tree gives less than the daggers and gems ask for`)
+  assert(html.includes(`<b>${s.dex.length} Dex, ${pick.size - s.dex.length} Int</b></td><td>${s.have[1]} Dex, ${s.have[2]} Int</td>`), `${s.n}: the table and the tree disagree on attributes`)
+  console.log(`${s.n}: ${points(tree)} points at level ${s.level}, ${size(tree, 0)} normal, ${size(tree, 1)} on set 1, ${size(tree, 2)} on set 2, ${s.dex.length} Dexterity and ${pick.size - s.dex.length} Intelligence nodes, ok`)
 }
