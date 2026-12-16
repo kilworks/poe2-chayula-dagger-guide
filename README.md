@@ -202,15 +202,19 @@ A skill gem needs a minimum uncut level: 3 for Blade of Night, 5 for Shadow Assa
 - 150 Spirit pays for Grim Bargain, Jagged Edge, Ghost Dance and Wind Dancer.
 - Chaos Inoculation only from 4,000 to 5,000 energy shield.
 
+### Rush route
+
+Every zone of Acts 1 to 6 (91 rows) in story order: what to do, what to skip or watch out for, the level to leave each act at and the gem level it allows. The permanent reward of a zone is printed in its row from the list below, and the build fails if a reward is missing from the route. Zone names and area levels were checked against the 1.0 world area data.
+
 ### Permanent campaign rewards
 
-26 rewards, most of them on optional bosses:
+27 rewards, most of them on optional bosses:
 
 | Act | Zone | Do | You get | Choose |
 | --- | --- | --- | --- | --- |
-| 1 | Clearfell | Kill Beira of the Rotten Pack | +10% cold resistance |  |
+| 1 | Clearfell | Kill Beira of the Rotten Pack, right-click the wolf head | +10% cold resistance |  |
 | 1 | Hunting Grounds | Kill the Crowbell | 2 weapon set points |  |
-| 1 | Freythorn | Kill the King in the Mists | +30 Spirit |  |
+| 1 | Freythorn | Kill the King in the Mists, right-click the skull | +30 Spirit |  |
 | 1 | Ogham Farmlands | Find Una's Lute, bring it to Una | 2 weapon set points |  |
 | 1 | Ogham Manor | Kill Candlemass, bring fire resistance | +20 maximum life |  |
 | 2 | Keth | Kill Kabala, Constrictor Queen | 2 weapon set points |  |
@@ -222,6 +226,7 @@ A skill gem needs a minimum uncut level: 3 for Blade of Night, 5 for Shadow Assa
 | 3 | Jiquani's Machinarium | Kill Blackjaw, the Remnant | +10% fire resistance |  |
 | 3 | Azak Bog | Kill Ignagduk, the Bog Witch | +30 Spirit |  |
 | 3 | Aggorat | Place the Sacrificial Heart on the altar | 2 weapon set points |  |
+| 4 | Isle of Kin | Kill the Blind Beast, drink the Sulphite Potion | +10% lightning resistance |  |
 | 4 | Whakapanu Island | Kill the Great White One, give the Shark Fin to Kaimana | A bonus to choose | Kaom's Lesson: 30% armour, evasion and energy shield |
 | 4 | Journey's End | Kill Captain Hartlin, then the optional boss Omniphobia | 2 weapon set points |  |
 | 4 | Abandoned Prison | Goddess of Justice | A flask bonus to choose | 30% mana recovery if you run dry, 30% life recovery if you do not |
@@ -339,7 +344,7 @@ The letters only use the game's default skill slots (LMB, MMB, RMB, Q W E R T, C
 - **Gems**: skills and supports of the stage, with the attribute each support costs, how gems work, and where the Spirit goes.
 - **Gear**: an inventory screen drawn for each stage, with the highest pieces the attributes of the tree allow, then slot by slot, upgrade order, dagger bases, resistances, flasks and charms, crafting, currency, loot filter, trade, endgame prices.
 - **Keys**: one key per skill, and the other keys a beginner needs.
-- **Attributes**, the list of permanent campaign rewards, first maps, common problems with their fix, and the words of the game explained.
+- **Rush route**, zone by zone for Acts 1 to 6. **Attributes**, the list of permanent campaign rewards, first maps, common problems with their fix, and the words of the game explained.
 - **Heatmap**: Trade top 10 ascendancies across the 4 modes, colour by share relative to the leader, Chayula highlighted. "n/a" means outside that mode's top 10.
 - **Checklist** for the mule step, also saved in `localStorage`.
 - Dark only, no external fonts, scripts or images.
