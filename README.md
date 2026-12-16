@@ -101,17 +101,26 @@ Campaign defense: life + Evasion/Energy Shield. Take life everywhere.
 
 ![Passive tree after the map respec](docs/passive-tree.png)
 
-| Stage | Points after it | To place | To refund | Notables, in order |
-| --- | --- | --- | --- | --- |
-| Act 1 | 21 | 21 | 0 | Flow Like Water, Essence of the Storm, Concussive Attack, Eye for Trouble, Essence of the Mountain |
-| Act 2 | 32 | 11 | 0 | Dizzying Sweep, Conservative Casting |
-| Acts 3-4 | 62 | 33 | 3 | Blinding Strike, A Debt to Darkness, Dissimulation, Oath of the Brotherhood, Silent Steps, Flow State, Perandus Heirloom |
-| Acts 5-6 | 91 | 29 | 0 | Distracted Target, Killer Instinct, Deceptive Coin, Whispers from the Dark, Torturer's Thrill |
-| Maps | 109 | 54 | 36 | Crashing Wave, Tenfold Attacks, Shatter Palm, Deep Trance, The Soul Meridian, Inner Faith, Withering Disintegration, Remnant Attraction, Event Horizon, Spaghettification, Teachings of the Brotherhood, Commandments of Silence, Chakra of Thought, Blighted Blade, Mindful Awareness |
+| Stage | Passive points | Level | Normal | Set 1 | Set 2 | Notables, in order |
+| --- | --- | --- | --- | --- | --- | --- |
+| Act 1 | 18 | 15 | 15 | 3 | 3 | Flow Like Water, Essence of the Storm, Concussive Attack, Eye for Trouble (I), Essence of the Mountain (II) |
+| Act 2 | 29 | 22 | 26 | 3 | 3 | Dizzying Sweep, Conservative Casting |
+| Acts 3-4 | 59 | 44 | 43 | 16 | 3 | Blinding Strike, A Debt to Darkness, Dissimulation, Oath of the Brotherhood (I), Silent Steps (I), Flow State (II), Perandus Heirloom (I) |
+| Acts 5-6 | 81 | 58 | 58 | 23 | 10 | Distracted Target, Killer Instinct, Deceptive Coin, Whispers from the Dark (I), Torturer's Thrill (II) |
+| Maps | 109 | 86 | 109 | 0 | 0 | Crashing Wave, Oath of the Brotherhood, Silent Steps, Flow State, Perandus Heirloom, Shatter Palm, Deep Trance, The Soul Meridian, Inner Faith, Withering Disintegration, Remnant Attraction, Event Horizon, Spaghettification, Teachings of the Brotherhood, Commandments of Silence, Chakra of Thought, Blighted Blade, Mindful Awareness |
 
-In the map respec, place the 5 points through Crashing Wave before refunding anything. Without them, the refund would cut 50 nodes from the Monk start.
+(I) and (II) mark nodes allocated on one weapon set only. The level is the one that gives that many points, with the weapon set quests done so far: 4 points per act, 24 in all.
 
-Counts include weapon set points. The page shows every node to click, with its stats.
+Weapon set points are not extra points. Each one turns a passive point into one node on set 1 and one node on set 2, and only the set in your hands counts ([PoE2 Wiki](https://www.poe2wiki.net/wiki/Weapon_set)). Keep the daggers on set 1 and fight there. The set 2 nodes are optional.
+
+Map respec, in this order:
+
+1. Refund all 33 weapon set nodes, which gives 23 points back.
+2. Place the 3 points through Crashing Wave. Without them, the next refund would cut the tree from the Monk start.
+3. Refund the 18 other nodes the map tree drops: Dizzying Sweep, Blinding Strike, Distracted Target, Essence of the Storm and their small nodes.
+4. Place the rest in order as points come. The 81 points of the campaign tree reach Withering Disintegration.
+
+The page shows every node to click, with its stats.
 
 ### Gear
 
@@ -141,18 +150,18 @@ The letters only use the game's default skill slots (LMB, MMB, RMB, Q W E R T, C
 
 ## How the data was checked
 
-- Ladder shares, ratings and stats are copied from a source in the footer, with its date. Only the tree point counts and the point order are computed.
-- The tree is MisoxShiru's act-by-act route, read from the diagrams on craftman.dev and matched node by node to the 1.0 tree data in Path of Building PoE2 (v0.26.0). CaptainLance9's own tree could not be read, his page blocks automated access.
-- One change to that route: the 4 trap notables (Engineering Enigma, Catalytic Trigger, Prospero's Pact, Clever Construction) and the nodes that only lead to them are removed, since this guide does not use traps. That saves 13 refunds in maps.
-- The order inside a stage is the shortest walk between the notables. `node tools/check-tree.mjs` replays the whole route and fails if a point has no link when placed or if a refund would cut the tree.
+- Ladder shares, ratings and stats are copied from a source in the footer, with its date. Only the tree point counts, the levels and the point order are computed.
+- The tree is MisoxShiru's act-by-act route with its weapon sets, from the build saved on [Exiles Base](https://exilesbase.com/poe2/build/perma-eclipse-dagger-acolyte-of-chayula-league-starter-shad-lRDUulR0qo) on 2026-12-16, matched to the 1.0 tree data in Path of Building PoE2 (v0.26.0). The craftman.dev diagrams (2026-12-14) give the same nodes for Acts 1 to 4, and the same for Acts 5-6 bar one leftover. CaptainLance9's own tree could not be read, his page blocks automated access.
+- Two changes to that route. The 4 trap notables (Engineering Enigma, Catalytic Trigger, Prospero's Pact, Clever Construction) and the nodes that only lead to them are removed, since this guide does not use traps. They were all on set 2. And 2 attribute nodes are normal points instead of set 1 nodes: the quests give only 16 weapon set points by Act 4, his tree asks for 18 there. The total cost is the same.
+- The order inside a stage is the shortest walk between the notables. `node tools/check-tree.mjs` replays the whole route and fails if a point has no link when placed, if a refund would cut the tree, or if a stage uses more weapon set points than the quests give.
 - The guide follows CaptainLance9's Verified Mobalytics guide (updated 2026-12-16) and was cross-checked with MisoxShiru (2026-12-15) and craftman.dev (2026-12-14). Where they disagree, CaptainLance9's guide wins (most favorited, updated last).
 - Ladder shares are one poe.ninja snapshot. They move daily: check [poe.ninja](https://poe.ninja/poe2/builds) for today's numbers.
 - No damage was measured in game. "Strongest" means expert ratings that agree with the ladder, not a DPS test.
 
 ## The page
 
-- **Stage selector**: Mule, Act 1, Act 2, Acts 3-4, Acts 5-6, Maps. It switches the steps, the passive tree and the ascendancy together. The source guides split by act and give no level ranges, so none are invented. The choice is saved in `localStorage`.
-- **Passive tree**: new points, points already taken and refunds in three different marks. Drag to move, Ctrl + wheel or the buttons to zoom, hover a node for its stats, click a notable in the list to zoom on its path.
+- **Stage selector**: Mule, Act 1, Act 2, Acts 3-4, Acts 5-6, Maps. It switches the steps, the passive tree and the ascendancy together. The choice is saved in `localStorage`.
+- **Passive tree**: new points, points already taken and refunds in three different marks, with a blue ring for set 1 nodes and a yellow ring for set 2 nodes. Drag to move, Ctrl + wheel or the buttons to zoom, hover a node for its stats, click a notable in the list to zoom on its path.
 - **Ascendancy tree**, gem table with Act 1 and later supports, and a table of common problems with their fix.
 - **Heatmap**: Trade top 10 ascendancies across the 4 modes, colour by share relative to the leader, Chayula highlighted. "n/a" means outside that mode's top 10.
 - **Checklist** for the mule step, also saved in `localStorage`.
@@ -163,12 +172,11 @@ The letters only use the game's default skill slots (LMB, MMB, RMB, Q W E R T, C
 - Snapshot of 2026-12-16. A patch can change the meta overnight; the authors mark their guides as work in progress.
 - The fourth ascendancy point may be blocked by the Breach quest bug until GGG fixes it.
 - Gem, support and quest reward locations come from the guides and were not replayed.
-- The tree sources do not say which weapon set each point belongs to, apart from the first two in Act 1.
-- MisoxShiru's tree was read in its 2026-12-14 version; he updated his guide on 2026-12-15.
+- The weapon sets come from a copy of MisoxShiru's build, not from his own page, which blocks automated access. He still updates it: his next tree (121 points, level 98) is not shown here.
 
 ## Credits
 
-Build and progression: [CaptainLance9](https://mobalytics.gg/poe-2/builds/chaos-dagger-chayula-shade-master), [MisoxShiru](https://mobalytics.gg/poe-2/builds/perma-eclipse-shades-acolyte-of-chayula-league-starter), [craftman.dev](https://guides.craftman.dev/poe2/1.0/builds/eclipse-dagger-acolyte-of-chayula/). Tree data: [Path of Building PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2), from the tree Grinding Gear Games publishes. Tier lists: [MetaRoad](https://metaroad.gg/poe2/meta/poe2-1-0-league-starter-tier-list). Ladder: [poe.ninja](https://poe.ninja/poe2/builds) via [ARPG Meta](https://arpgmeta.com/poe-2-builds-tier-list/).
+Build and progression: [CaptainLance9](https://mobalytics.gg/poe-2/builds/chaos-dagger-chayula-shade-master), [MisoxShiru](https://mobalytics.gg/poe-2/builds/perma-eclipse-shades-acolyte-of-chayula-league-starter), [craftman.dev](https://guides.craftman.dev/poe2/1.0/builds/eclipse-dagger-acolyte-of-chayula/). Weapon sets: [Exiles Base](https://exilesbase.com/). Tree data: [Path of Building PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2), from the tree Grinding Gear Games publishes. Tier lists: [MetaRoad](https://metaroad.gg/poe2/meta/poe2-1-0-league-starter-tier-list). Ladder: [poe.ninja](https://poe.ninja/poe2/builds) via [ARPG Meta](https://arpgmeta.com/poe-2-builds-tier-list/).
 
 Fan-made, not affiliated with or endorsed by Grinding Gear Games. Path of Exile is a trademark of Grinding Gear Games.
 
