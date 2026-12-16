@@ -252,7 +252,7 @@ nav a{margin-left:14px;font-size:13px}
     <tr><td>Shroud</td><td>Dash into stealth</td><td>Conceal</td><td>Conceal, Rapid Attacks II, Cooldown Recovery II</td></tr>
     <tr><td>Blade of Night</td><td>Clear, Darkness</td><td>Magnified Area I, Lightning Attunement</td><td>Close Combat II, Rapid Attacks II, Magnified Area II, Momentum</td></tr>
     <tr><td>Ethereal Knives</td><td>Impales on bosses</td><td>Retreat I, Rapid Attacks I</td><td>Retreat III, Rapid Attacks II, Withering Touch, Chain II</td></tr>
-    <tr><td>Viper Strike</td><td>Boss damage until Shadow Assault</td><td>Lightning Attunement, Innervate</td><td>Dropped</td></tr>
+    <tr><td>Viper Strike</td><td>Boss damage until Shadow Assault</td><td>Lightning Attunement, Innervate</td><td>Remove it once Shadow Assault is in</td></tr>
     <tr><td>Shadow Assault</td><td>Boss damage, makes Shades</td><td>Crescendo I</td><td>Crescendo I, Close Combat II, Rapid Attacks II, Concentrated Area</td></tr>
     <tr><td>War Banner</td><td>Boss fights in the campaign</td><td>Prolonged Duration I</td><td></td></tr>
     <tr><td>Nightmare</td><td>Extra Shades before and during a boss</td><td></td><td>Prolonged Duration III, Close Combat II, Rapid Attacks II</td></tr>
@@ -363,18 +363,20 @@ const edge=(N,[a,b,r,s])=>`M${N[a][0]} ${N[a][1]}`+(r?`A${r} ${r} 0 0 ${s} `:'L'
 function viewer(svg,G){
  let vb=[0,0,1,1];
  const tt=$('#tt'),set=v=>{vb=v;svg.setAttribute('viewBox',v.join(' '));const b=svg.getBoundingClientRect();svg.style.setProperty('--u',Math.max(v[2]/b.width,v[3]/b.height));labels()};
- let names=[];
+ let names=[],line=[];
  function draw(cls,nums,start){
   const E=e=>{const a=cls[e[0]]||(e[0]===start&&cls[e[1]]),b=cls[e[1]]||(e[1]===start&&cls[e[0]]);return !a||!b||a==='out'||b==='out'?'':(a==='new'||b==='new')?' new':' old'};
   const es=G.edges.map(e=>[E(e),e]).sort((a,b)=>a[0].length-b[0].length||(a[0]>b[0]?1:-1));
   svg.innerHTML=es.map(([c,e])=>`<path class="e${c}" d="${edge(G.nodes,e)}"/>`).join('')
    +G.nodes.map((n,i)=>`<circle class="n ${i===start?'start':cls[i]||''}" data-i="${i}" cx="${n[0]}" cy="${n[1]}" r="${RAD[n[2]]}"/>`).join('')
    +'<g class="lb"></g>';
+  line=[...svg.querySelectorAll(G===D?'.e.new,.e.old':'.e')].flatMap(p=>{const l=p.getTotalLength(),k=Math.ceil(l/25);return Array.from({length:k+1},(_,j)=>{const q=p.getPointAtLength(l*j/k);return[q.x,q.y]})});
   names=nums;labels()}
- // place each name on the first free side of its node
+ // place each name on the free side of its node that the fewest lines cross
  function labels(){const g=svg.querySelector('.lb');if(!g)return;const u=parseFloat(svg.style.getPropertyValue('--u'))||1,h=15*u,put=names.map(([i])=>{const n=G.nodes[i],r=RAD[n[2]];return[n[0]-r,n[1]-r,n[0]+r,n[1]+r]});
   g.innerHTML=names.map(([i,k])=>{const n=G.nodes[i],w=n[3].length*6.9*u,r=RAD[n[2]]+5*u;
-   const c=[['start',n[0]+r,n[1],n[0]+r],['end',n[0]-r,n[1],n[0]-r-w],['middle',n[0],n[1]-r-h/2,n[0]-w/2],['middle',n[0],n[1]+r+h/2,n[0]-w/2]].map(([a,x,y,l])=>({a,x,y,b:[l,y-h/2,l+w,y+h/2]}));
+   const q=r*.7,R=n[0]+q,L=n[0]-q,up=n[1]-q-h/2,dn=n[1]+q+h/2;
+   const c=[['start',n[0]+r,n[1],n[0]+r],['end',n[0]-r,n[1],n[0]-r-w],['middle',n[0],n[1]-r-h/2,n[0]-w/2],['middle',n[0],n[1]+r+h/2,n[0]-w/2],['start',R,up,R],['start',R,dn,R],['end',L,up,L-w],['end',L,dn,L-w]].map(([a,x,y,l])=>{const b=[l,y-h/2,l+w,y+h/2];return{a,x,y,b,hit:line.filter(p=>p[0]>b[0]&&p[0]<b[2]&&p[1]>b[1]&&p[1]<b[3]).length}}).sort((a,b)=>a.hit-b.hit);
    const free=c.find(({b})=>b[0]>vb[0]&&b[2]<vb[0]+vb[2]&&!put.some(p=>p[0]<b[2]&&p[2]>b[0]&&p[1]<b[3]&&p[3]>b[1]));
    if(free)put.push(free.b);
    return `<text class="num" x="${n[0]}" y="${n[1]}">${RAD[n[2]]/u>6?k:''}</text>`+(free?`<text class="nm" text-anchor="${free.a}" x="${free.x}" y="${free.y}">${esc(n[3])}</text>`:'')}).join('')}
