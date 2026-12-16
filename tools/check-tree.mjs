@@ -43,7 +43,8 @@ for (const s of D.stages) {
   refund(fromSet, 'weapon set nodes')
   const steps = [...s.steps]
   if (s.bridge) place(steps.shift())
-  assert(points(tree) <= Math.max(before, 1) || !s.bridge, `${s.n}: step 1 needs more points than the refund gives`)
+  // step 1 is paid by the refunded weapon set points, or by the next levels when there are none
+  assert(!s.bridge || points(tree) <= (fromSet.length ? before : s.level - 1 + s.quest), `${s.n}: step 1 needs more points than you have`)
   refund(normal, 'normal nodes')
   steps.forEach(place)
   s.rest.forEach(n => tree.set(n, kind(n)))
