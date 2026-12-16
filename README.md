@@ -278,7 +278,7 @@ The page shows every node to click, with its stats.
 
 Order of upgrades: daggers, boots with movement speed, amulet with melee levels, life and resistances, crit chance once Grim Bargain is in, and the +3 melee amulet last. Two daggers with 100% increased physical damage are the target for Act 4. Physical beats elemental on daggers: it gives mana leech, and the Shades turn it into chaos. Get cold resistance before Count Geonor (Lesser Glacial Rune, or Lesser Storm Rune for lightning, to fill gaps).
 
-Cost on 2026-12-16, from ConquestCapped: about 110 Exalted Orbs for the first maps, 2.4 Divine Orbs for comfortable mapping, 19 Divine Orbs for the full set. The page also has the dagger bases by level, belt, flasks, charms, runes and jewels, how to make a dagger, what to do with each orb, a loot filter, how to buy and sell, the price of each endgame piece, and a search string for vendors.
+Cost on 2026-12-16, from ConquestCapped: about 110 Exalted Orbs for the first maps, 2.4 Divine Orbs for comfortable mapping, 19 Divine Orbs for the full set. The page also has the dagger bases by level, belt, flasks, charms, runes and jewels, how to make a dagger, what to do with each orb, a loot filter, which add-on programs are allowed, how to buy and sell, the price of each endgame piece, and a search string for vendors.
 
 ### Attributes
 
