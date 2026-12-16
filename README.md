@@ -2,7 +2,7 @@
 
 A step-by-step guide with an interactive passive tree for the chaos dagger Acolyte of Chayula (Monk) in Path of Exile 2 1.0 "Conquerors of Wraeclast", Softcore Trade, starting from nothing. Written for a beginner who wants the strongest build the current data supports.
 
-Open `index.html` in a browser (or the GitHub Pages link in the repo sidebar). It works offline: no network calls, no dependencies, one file.
+Open `index.html` in a browser (or the GitHub Pages link in the repo sidebar). It works offline from a clone: no dependencies, no request to another site. The pictures are in `img/`.
 
 ![Act 1 steps and passive tree](docs/dashboard.png)
 
@@ -300,12 +300,14 @@ Dexterity is for the daggers and the green supports, Intelligence for the skill 
 | When | Sequence (suggested keys) |
 | --- | --- |
 | Clear a pack | W Shroud, Q Blade of Night from stealth |
-| Boss, Act 1 | Q Blade of Night, W Shroud (back off), E Ethereal Knives ×1-2, R Viper Strike until Shroud is back |
-| Boss, campaign | Q Blade of Night, W Shroud, E Ethereal Knives, T War Banner, R Shadow Assault on repeat |
-| Untargetable boss | RMB Nightmare, R Shadow Assault to max Shades before it becomes attackable |
+| Boss, Act 1 | Q Blade of Night, W Shroud (back off), E Ethereal Knives x1-2, R Viper Strike until Shroud is back |
+| Boss, Acts 2 to 4 | Ctrl + Q Whispers of the Damned, Q Blade of Night, W Shroud (back off), E Ethereal Knives, Ctrl + T War Banner, R Shadow Assault on repeat |
+| Untargetable boss, level 52 and up | RMB Nightmare, R Shadow Assault to max Shades before it becomes attackable |
+| Boss, maps | MMB Eclipse, R Shadow Assault, RMB Nightmare, R Shadow Assault, Q Blade of Night, all inside Eclipse |
 | Boss that is still alive | a few hits, Ctrl + Q Dreamer's Wrath |
-| Endgame with Archon | T Archon of Chayula, Q Blade of Night, RMB Nightmare, MMB Eclipse, R Shadow Assault until stunned, Q Blade of Night on repeat |
-| Endgame burst | MMB Eclipse, R Shadow Assault, RMB Nightmare, R Shadow Assault, Q Blade of Night, all inside Eclipse |
+| Endgame with Archon | E Archon of Chayula, Q Blade of Night, RMB Nightmare, MMB Eclipse, R Shadow Assault until stunned, Q Blade of Night on repeat |
+
+A skill keeps the same key from Act 1 to the end. The page draws each sequence with the icons of the game, and lists all the keys of click-to-move. With WASD, W walks: the skill slots are on other keys.
 
 The letters only use the game's default skill slots (LMB, MMB, RMB, Q W E R T, Ctrl + Q to T for the second bar), so nothing collides with dodge roll (Space) or weapon swap (X). Defaults from the Fextralife controls page, edited 2026-09-22.
 
@@ -331,20 +333,25 @@ The letters only use the game's default skill slots (LMB, MMB, RMB, Q W E R T, C
 
 - **Stage selector**: Mule, Act 1, Act 2, Acts 3-4, Acts 5-6, Maps, Endgame. It switches the steps, the passive tree, the ascendancy and the gems together, and stays at the top with the section links while you scroll. The choice is saved in `localStorage`.
 - **Steps of each stage**: zone levels, town, last boss and its damage, what to do in order, combos, gear, and when to move on.
-- **Passive tree**: new points, points already taken and refunds in three different marks, with a blue ring for set 1 nodes and a yellow ring for set 2 nodes. Drag to move, Ctrl + wheel or the buttons to zoom, hover a node for its stats, click a notable in the list to zoom on its path. Attribute nodes show D or I, the attribute to choose.
+- **Pictures**: the icon of the game beside each skill, support, passive and item name the guide asks you to find, your skill bar at each stage, and the combos as a row of icons with their keys.
+- **Passive tree**: the icon of each notable, as on the game's tree, new points, points already taken and refunds in three different marks, with a blue ring for set 1 nodes and a yellow ring for set 2 nodes. Drag to move, Ctrl + wheel or the buttons to zoom, hover a node for its stats, click a notable in the list to zoom on its path. Attribute nodes show D or I, the attribute to choose.
 - **Ascendancy tree**, the key of each Trial, and the quest that unlocks Archon of Chayula.
 - **Gems**: skills and supports of the stage, with the attribute each support costs, how gems work, and where the Spirit goes.
-- **Gear**: slot by slot, upgrade order, dagger bases, resistances, flasks and charms, crafting, currency, loot filter, trade, endgame prices.
+- **Gear**: an inventory screen drawn for each stage, with the highest pieces the attributes of the tree allow, then slot by slot, upgrade order, dagger bases, resistances, flasks and charms, crafting, currency, loot filter, trade, endgame prices.
+- **Keys**: one key per skill, and the other keys a beginner needs.
 - **Attributes**, the list of permanent campaign rewards, first maps, common problems with their fix, and the words of the game explained.
 - **Heatmap**: Trade top 10 ascendancies across the 4 modes, colour by share relative to the leader, Chayula highlighted. "n/a" means outside that mode's top 10.
 - **Checklist** for the mule step, also saved in `localStorage`.
-- Dark only, no external fonts or scripts.
+- Dark only, no external fonts, scripts or images.
 
 ## Limits
 
 - Snapshot of 2026-12-16. A patch can change the meta overnight; the authors mark their guides as work in progress.
 - The fourth ascendancy point may be blocked by the Breach quest bug until GGG fixes it.
 - The tree on CaptainLance9's page is not compared here, see above.
+- No portrait of bosses, the wiki that has them blocks automated access. The boss name, level and damage are written instead.
+- Dreamer's Wrath has no icon in the public exports, so it wears the one of Herald of Chayula. The game itself shares some pictures, such as Face Mask and Brigand Mask: read the name.
+- No passive of the 1.0 tree spreads poison to other enemies. The gem Herald of Plague does, and this build does not use it.
 - Prices are one day's trade listings and move fast at the start of a league.
 - Gem, support and quest reward locations come from the guides and were not replayed.
 - The weapon sets come from a copy of MisoxShiru's build, not from the author's page, which blocks automated access. The build is still updated.
@@ -353,8 +360,10 @@ The letters only use the game's default skill slots (LMB, MMB, RMB, Q W E R T, C
 
 Build and progression: [CaptainLance9](https://mobalytics.gg/poe-2/builds/chaos-dagger-chayula-shade-master), [MisoxShiru](https://mobalytics.gg/poe-2/builds/perma-eclipse-shades-acolyte-of-chayula-league-starter), [craftman.dev](https://guides.craftman.dev/poe2/1.0/builds/eclipse-dagger-acolyte-of-chayula/). Weapon sets: [Exiles Base](https://exilesbase.com/). Map gear and prices: [ConquestCapped](https://conquestcapped.com/guides/path-of-exile-2/eclipse-chayula-build/). Campaign and rules: [ConquestCapped](https://conquestcapped.com/guides/path-of-exile-2/resistances/), [raiddex](https://raiddex.com/en/path-of-exile-2/guides/act-bosses), [games.gg](https://games.gg/path-of-exile-2/guides/path-of-exile-2-ascendancy-trials-all-8-points/), [pathofexile2guide](https://pathofexile2guide.com/loot-filter/), [PoExile](https://poexile.com/news/2026-12-12-maxroll-atlas-tips/), [ExileDB](https://exiledb.com/tools/respec). Crafting: [CaptainLance9's video](https://www.youtube.com/watch?v=DI97aD13I-U). Tree data: [Path of Building PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2), from the tree Grinding Gear Games publishes. Tier lists: [MetaRoad](https://metaroad.gg/poe2/meta/poe2-1-0-league-starter-tier-list). Ladder: [poe.ninja](https://poe.ninja/poe2/builds) via [ARPG Meta](https://arpgmeta.com/poe-2-builds-tier-list/).
 
-Fan-made, not affiliated with or endorsed by Grinding Gear Games. Path of Exile is a trademark of Grinding Gear Games.
+Game art: © Grinding Gear Games, all rights reserved. Skill, support and item pictures come from the [RePoE](https://repoe-fork.github.io/poe2/) export, passive icons and class portraits from Path of Building PoE2.
+
+Fan-made. This product isn't affiliated with or endorsed by Grinding Gear Games in any way. Path of Exile is a trademark of Grinding Gear Games.
 
 ## License
 
-MIT for the page and the text written here. Linked guides belong to their authors.
+MIT for the page and the text written here. It does not cover the pictures in `img/`, which belong to Grinding Gear Games, nor the linked guides, which belong to their authors.
