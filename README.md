@@ -14,7 +14,7 @@ Data from 2026-12-16, patch 1.0.0b Hotfix 3:
 | --- | --- | --- |
 | Tier lists | S on all 5 lists compared | MetaRoad league starter tier list |
 | Trade ladder share | 11.27%, #3 and rising | poe.ninja snapshot via ARPG Meta, 03:50 UTC |
-| SSF / HC / HC SSF share | 7.75% / 7.33% / 6.34%, #3 / #3 / #5 | same snapshot |
+| SSF / HC / HC SSF share | 7.75% / 7.33% / 6.34%, #3 / #3 / #4 | same snapshot |
 | Weapon choice | 43% of Chayula players use dual daggers | poe.ninja |
 
 The Decay passive adds chaos damage on every hit, so bosses die fast even with a weak weapon.
@@ -118,7 +118,7 @@ The letters only use the game's default skill slots (LMB, MMB, RMB, Q W E R T, C
 ## How the data was checked
 
 - Every number on the page is copied from a source in the footer, with its date. Nothing is computed or estimated.
-- The guide follows CaptainLance9's Verified Mobalytics guide (updated 2026-12-16) and was cross-checked with MisoxShiru (2026-12-15) and craftman.dev (2026-12-14). Where they disagree, the Verified guide wins.
+- The guide follows CaptainLance9's Verified Mobalytics guide (updated 2026-12-16) and was cross-checked with MisoxShiru (2026-12-15) and craftman.dev (2026-12-14). Where they disagree, CaptainLance9's guide wins (most favorited, updated last).
 - Ladder shares are one poe.ninja snapshot. They move daily: check [poe.ninja](https://poe.ninja/poe2/builds) for today's numbers.
 - No damage was measured in game. "Strongest" means expert ratings that agree with the ladder, not a DPS test.
 
