@@ -345,6 +345,7 @@ The letters only use the game's default skill slots (LMB, MMB, RMB, Q W E R T, C
 - **Gear**: an inventory screen drawn for each stage, with the highest pieces the attributes of the tree allow, then slot by slot, upgrade order, dagger bases, resistances, flasks and charms, crafting, currency, loot filter, trade, endgame prices.
 - **Keys**: one key per skill, and the other keys a beginner needs.
 - **Rush route**, zone by zone for Acts 1 to 6. **Attributes**, the list of permanent campaign rewards, first maps, 41 problems a beginner runs into, each with its fix, and the words of the game explained.
+- **Not enough life**: which pieces can give it, how much per item level, and how to add it. **What players say**: the 47 comments found under the two Mobalytics guides on 2026-12-16 and 17, summed up by subject, each with what could be checked.
 - **Heatmap**: Trade top 10 ascendancies across the 4 modes, colour by share relative to the leader, Chayula highlighted. "n/a" means outside that mode's top 10.
 - **Checklist** for the mule step, also saved in `localStorage`.
 - Dark only, no external fonts, scripts or images.
