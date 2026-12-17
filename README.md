@@ -15,11 +15,9 @@ Data from 2026-12-16, patch 1.0.0b Hotfix 3:
 | Tier lists | S on all 5 lists compared | MetaRoad league starter tier list |
 | Trade ladder share | 11.27%, #3 and rising | poe.ninja snapshot via ARPG Meta, 03:50 UTC |
 | SSF / HC / HC SSF share | 7.75% / 7.33% / 6.34%, #3 / #3 / #4 | same snapshot |
-| Weapon choice | 43% of Chayula players use dual daggers | poe.ninja |
+| Weapon choice | 43% of Chayula players use dual daggers | MetaRoad |
 
-The Decay passive adds chaos damage on every hit, so bosses die fast even with a weak weapon.
-
-Master at Arms is the most played ascendancy (20.28% of Trade) but only rated A, and the top ladder players run Engage + Eviscerate rather than the popular guides' skills. The other S picks are Trap Infiltrator (Dart Trap nerf announced), Gemling Legionnaire with Oil Grenade, and Tactician.
+The other S picks are Master at Arms (no. 1 on the ladder), Trap Infiltrator (MetaRoad says Mobalytics expects a nerf of Dart Trap), Gemling Legionnaire with Oil Grenade, and Tactician.
 
 Beginner warning: this is a combo build. Bosses need a 3 to 4 skill sequence, not one button.
 
@@ -70,13 +68,13 @@ Boss rotation: Blade of Night ×1, Shroud, Ethereal Knives for Impale, War Banne
 | --- | --- | --- | --- | --- |
 | 1 | 1 to 15 | Count Geonor, 15 | cold, physical | 0 |
 | 2 | 16 to 31 | Jamanra, the Abomination, 31 | lightning, physical | -10% |
-| 3 | 33 to 45 | Doryani, 45 | lightning, fire, cold | -20% |
-| 4 | 46 to 53 | Tavakai, 53 | physical, fire, cold | -30% |
-| 5 | 54 to 60 | Lumerius, 60 | physical, lightning, fire | -40%, then -50% |
-| 6 | 61 to 64 | The Beast, 64 | every element | -50% |
+| 3 | 33 to 45 | Doryani, 45 | all four types, fire and lightning most | -20% |
+| 4 | 46 to 53 | Tavakai, 53 | mostly physical, fire and cold in the last phase | -30% |
+| 5 | 54 to 60 | Lumerius, 60 | lightning and fire most | -40%, then -50% |
+| 6 | 61 to 64 | The Beast, 64 | three forms, beams of fire, cold and lightning in the second | -50% |
 | Maps | 65 to 79 | one per map | varies | -60% |
 
-Life on every piece, evasion and energy shield as base. Be at the level of the boss, or 1 to 2 above.
+Life on every piece, evasion and energy shield as base.
 
 ### Ascendancy Trials
 
@@ -192,15 +190,15 @@ A skill gem needs a minimum uncut level: 3 for Blade of Night, 5 for Shadow Assa
 - Rotation: Eclipse, Shadow Assault, Nightmare, Shadow Assault for maximum Shades, then Blade of Night. Dreamer's Wrath triggers the Herald explosions on a living boss.
 - Eclipse goes on weapon set 2, everything else on the daggers in set 1. Despair is optional: level 18 asks for 137 Intelligence.
 - Withering Disintegration turns off all your damage over time.
-- Get 75% fire, cold and lightning resistance before the first map: about 120% of each on gear, the campaign gives 15.
-- Use the best Waystone on a map with a Powerful Map Boss, which always drops a higher tier. A death costs 10% of the level.
+- Get 75% fire, cold and lightning resistance before the first map: about 120% fire, 120% cold and 110% lightning on gear, because the campaign gives 15, 15 and 25.
+- Use the best Waystone on a map with a Powerful Map Boss, the main source of higher tiers (OutputLag). A death costs 10% of the experience of the level (raiddex).
 
 ### Step 5: endgame, level 87 and up
 
 - The tree adds six defensive notables and drops Shatter Palm.
 - Boss burst: Archon of Chayula, Blade of Night, Nightmare, Eclipse, Shadow Assault until the boss is stunned, then Blade of Night on repeat.
 - 150 Spirit pays for Grim Bargain, Jagged Edge, Ghost Dance and Wind Dancer.
-- Chaos Inoculation only from 4,000 to 5,000 energy shield.
+- Chaos Inoculation is a choice, not a goal: CaptainLance9 takes it only once his evasion and energy shield gear is good, Jungroan's planner at 5,000 energy shield or more.
 
 ### Rush route
 
@@ -328,7 +326,7 @@ The letters only use the game's default skill slots (LMB, MMB, RMB, Q W E R T, C
 - The gem sets are those of MisoxShiru and CaptainLance9, without the traps. The order of the supports is ours. The build of the page fails if a support is not in the 1.0 gem data, if one skill holds two supports of a family, or if the first column asks for more attributes or Spirit than the stage gives.
 - The respec cost uses the 1.0.0 price table of [ExileDB](https://exiledb.com/tools/respec), attribute nodes at half price.
 - Trial keys, act bosses, campaign rewards, resistance penalties and loot filter steps come from the guides listed in Credits, read on 2026-12-16.
-- The Chaos Inoculation threshold comes from three guides for other evasion and energy shield Monks. The authors of this build give none.
+- The authors of this build give no energy shield number for Chaos Inoculation. The 5,000 comes from Jungroan's planner, another Acolyte of Chayula build.
 - Gear priorities come from CaptainLance9 and MisoxShiru, the thresholds for maps, the runes and the prices from [ConquestCapped](https://conquestcapped.com/guides/path-of-exile-2/eclipse-chayula-build/) (2026-12-16).
 - The guide follows CaptainLance9's Verified Mobalytics guide (updated 2026-12-16) and was cross-checked with MisoxShiru (2026-12-15) and craftman.dev (2026-12-14). Where they disagree, CaptainLance9's guide wins (most favorited, updated last).
 - Ladder shares are one poe.ninja snapshot. They move daily: check [poe.ninja](https://poe.ninja/poe2/builds) for today's numbers.
