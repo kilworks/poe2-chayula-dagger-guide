@@ -320,7 +320,7 @@ The letters only use the game's default skill slots (LMB, MMB, RMB, Q W E R T, C
 
 ## How the data was checked
 
-- Ladder shares, ratings and stats are copied from a source in the footer, with its date. Only the tree point counts, the levels, the point order and the attribute split are computed.
+- Ladder shares, ratings and stats are copied from a source in the footer, with its date. Only the tree point counts, the levels, the point order and the attribute split are computed. Facts about the game come from the 1.0 game data or from a page listed in the footer. The key layout, the order of the supports and the upgrade order are choices of this guide, and the page says so.
 - The tree is MisoxShiru's act-by-act route with its weapon sets, from the build saved on [Exiles Base](https://exilesbase.com/poe2/build/perma-eclipse-dagger-acolyte-of-chayula-league-starter-shad-lRDUulR0qo) on 2026-12-16, matched to the 1.0 tree data in Path of Building PoE2 (v0.26.0). The craftman.dev diagrams (2026-12-14) give the same nodes for Acts 1 to 4, and the same for Acts 5-6 bar one leftover. The tree on CaptainLance9's page could not be read, that page blocks automated access.
 - Two changes to that route. The 4 trap notables (Engineering Enigma, Catalytic Trigger, Prospero's Pact, Clever Construction) and the nodes that only lead to them are removed, since this guide does not use traps. They were all on set 2. And 2 attribute nodes are normal points instead of set 1 nodes: the quests give only 16 weapon set points by Act 4, the source tree asks for 18 there. The total cost is the same.
 - The order inside a stage is the shortest walk between the notables. `node tools/check-tree.mjs` replays the whole route and fails if a point has no link when placed, if a refund would cut the tree, if step 1 costs more than the points you have, or if a stage uses more weapon set points than the quests give. It also fails if an attribute node has no valid choice, or if the attribute totals shown are wrong or too low.
@@ -344,7 +344,7 @@ The letters only use the game's default skill slots (LMB, MMB, RMB, Q W E R T, C
 - **Gems**: skills and supports of the stage, with the attribute each support costs, how gems work, and where the Spirit goes.
 - **Gear**: an inventory screen drawn for each stage, with the highest pieces the attributes of the tree allow, then slot by slot, upgrade order, dagger bases, resistances, flasks and charms, crafting, currency, loot filter, trade, endgame prices.
 - **Keys**: one key per skill, and the other keys a beginner needs.
-- **Rush route**, zone by zone for Acts 1 to 6. **Attributes**, the list of permanent campaign rewards, first maps, 39 problems a beginner runs into, each with its fix and its source, and the words of the game explained.
+- **Rush route**, zone by zone for Acts 1 to 6. **Attributes**, the list of permanent campaign rewards, first maps, 41 problems a beginner runs into, each with its fix, and the words of the game explained.
 - **Heatmap**: Trade top 10 ascendancies across the 4 modes, colour by share relative to the leader, Chayula highlighted. "n/a" means outside that mode's top 10.
 - **Checklist** for the mule step, also saved in `localStorage`.
 - Dark only, no external fonts, scripts or images.
